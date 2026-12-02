@@ -1,0 +1,1 @@
+© 2026 [Ian Software](https://ian-software.neocities.org). All rights reversed. Since 2016. 
