@@ -2,8 +2,6 @@
 
 ***
 # NSIS Installer Builder
-[Jump to navigation](https://nsis.sourceforge.io/Main_Page#column-one)
-[Jump to search](https://nsis.sourceforge.io/Main_Page#searchInput)
 
 NSIS Installer Builder (Nullsoft Scriptable Install System) is a professional open source system to create Windows installers based using NSIS. It is designed to be as small and flexible as possible and is therefore very suitable for internet distribution.
 
